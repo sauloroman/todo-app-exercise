@@ -1,0 +1,8 @@
+.env
+
+node_modules/
+postgres/
+mongo/
+/generated/prisma
+
+/generated/prisma
